@@ -1,0 +1,1 @@
+Esta pagina es para mostrar la ubicacion de una Coop. minera ouestos de trabajo entorno y mandar solisitudes de empleo
